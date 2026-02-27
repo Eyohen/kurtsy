@@ -182,6 +182,7 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-3 gap-16 lg:gap-24 mb-16">
             <div>
               <span className="font-serif text-2xl lg:text-3xl block mb-6">
+                
                 <span className="text-white">SilahSami</span>
                 {/* <span className="text-[#C5A25D]"> Lolia</span> */}
               </span>

@@ -13,8 +13,8 @@ export default function AboutPage() {
           <div className="flex items-center justify-between h-20 lg:h-24">
             <Link to="/" className="flex items-center">
               <span className="font-serif text-2xl lg:text-3xl tracking-tight">
-                <span className="text-foreground">Kurtsy</span>
-                <span className="text-[#C5A25D]"> Lolia</span>
+                <span className="text-foreground">SilahSami</span>
+                {/* <span className="text-[#C5A25D]"> Lolia</span> */}
               </span>
             </Link>
 
@@ -67,7 +67,7 @@ export default function AboutPage() {
               <h2 className="font-serif text-3xl lg:text-4xl text-foreground mb-8">Our Story</h2>
               <div className="space-y-6 text-muted-foreground leading-relaxed">
                 <p>
-                  Kurtsy Lolia was founded on a simple yet powerful principle: that true luxury lies not in excess, but in the seamless execution of every detail.
+                 SilahSami was founded on a simple yet powerful principle: that true luxury lies not in excess, but in the seamless execution of every detail.
                 </p>
                 <p>
                   What began as a boutique service for a select group of discerning clients has evolved into a globally recognized concierge firm, trusted by corporate leaders and high-net-worth individuals across continents.
@@ -182,8 +182,8 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-3 gap-16 lg:gap-24 mb-16">
             <div>
               <span className="font-serif text-2xl lg:text-3xl block mb-6">
-                <span className="text-white">Kurtsy</span>
-                <span className="text-[#C5A25D]"> Lolia</span>
+                <span className="text-white">SilahSami</span>
+                {/* <span className="text-[#C5A25D]"> Lolia</span> */}
               </span>
               <p className="text-white/50 text-sm leading-relaxed">
                 Premium full-service concierge for corporate and high-net-worth clients.
@@ -211,7 +211,7 @@ export default function AboutPage() {
           </div>
 
           <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
-            <p className="text-white/30 text-xs">© 2025 Kurtsy Lolia. All rights reserved.</p>
+            <p className="text-white/30 text-xs">© 2026 SilahSami. All rights reserved.</p>
             <p className="text-white/30 text-xs tracking-wider">Luxury, Perfected.</p>
           </div>
         </div>

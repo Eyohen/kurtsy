@@ -3,7 +3,7 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Custom luxury color palette for Kurtsy Lolia */
+/* Custom luxury color palette for SilahSami*/
 :root {
   --background: oklch(1 0 0); /* Pure White */
   --foreground: oklch(0.08 0 0); /* Jet Black */

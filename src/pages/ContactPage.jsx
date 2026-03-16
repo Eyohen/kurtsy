@@ -173,7 +173,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-serif text-lg text-foreground mb-1">Phone</h3>
-                    <p className="text-muted-foreground text-sm">+1 (555) 123-4567</p>
+                    <p className="text-muted-foreground text-sm">+ 1 617 216 5170 ; + 234 908 560 8270</p>
                   </div>
                 </div>
 
@@ -191,7 +191,7 @@ export default function ContactPage() {
               <div className="mt-12 pt-12 border-t border-black/5">
                 <h3 className="font-serif text-lg text-foreground mb-4">Office Hours</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  While our concierge team is available 24/7 for urgent requests, our main office operates Monday through Friday, 9:00 AM to 6:00 PM EST.
+                  While our concierge team is available 24/7 for urgent requests, our main office operates Monday through Friday, 9:00 AM to 6:00PM GMT +1.
                 </p>
               </div>
             </div>

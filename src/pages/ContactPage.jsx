@@ -173,7 +173,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-serif text-lg text-foreground mb-1">Phone</h3>
-                    <p className="text-muted-foreground text-sm">+ 1 617 216 5170 ; + 234 908 560 8270</p>
+                    <p className="text-muted-foreground text-sm">+ 1 617 216 5170 ; + 234 810 693 2527</p>
                   </div>
                 </div>
 

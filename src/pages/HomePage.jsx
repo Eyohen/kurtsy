@@ -2,6 +2,7 @@ import { Link } from "react-router-dom"
 import { useState, useRef } from "react"
 import { ArrowRight, ChevronLeft, ChevronRight, Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import logo from '/logo.jpeg'
 
 const services = [
   {
@@ -79,11 +80,13 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-background">
       {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-50 bg-white/98 backdrop-blur-sm border-b border-black/5">
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-white backdrop-blur-sm border-b border-black/5">
         <div className="container mx-auto px-6 lg:px-16 xl:px-24">
           <div className="flex items-center justify-between h-20 lg:h-24">
             <Link to="/" className="flex items-center">
+                 <img src={logo}  className='w-12 object-cover' alt="kurtsylolia logo"/>
               <span className="font-serif text-2xl lg:text-3xl tracking-tight">
+           
                 <span className="text-foreground">Kurtsy</span>
                 <span className="text-[#C5A25D]"> Lolia</span>
               </span>

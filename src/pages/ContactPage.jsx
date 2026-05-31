@@ -157,7 +157,7 @@ export default function ContactPage() {
               </p>
 
               <div className="space-y-8">
-                <div className="flex items-start gap-6">
+                <div className="flex items-start gap-6"> 
                   <div className="w-12 h-12 border border-[#C5A25D]/30 flex items-center justify-center flex-shrink-0">
                     <Mail className="text-[#C5A25D]" size={18} strokeWidth={1.5} />
                   </div>
